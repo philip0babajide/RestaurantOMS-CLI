@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Name": "Jollof Rice \u0026 Grilled Chicken",
+    "Category": "Main",
+    "Price": 4500,
+    "IsAvailable": true
+  },
+  {
+    "Id": 2,
+    "Name": "Fried Rice \u0026 Peppered Beef",
+    "Category": "Main",
+    "Price": 4000,
+    "IsAvailable": true
+  },
+  {
+    "Id": 3,
+    "Name": "Pounded Yam \u0026 Egusi Soup",
+    "Category": "Main",
+    "Price": 5000,
+    "IsAvailable": true
+  },
+  {
+    "Id": 4,
+    "Name": "Plantain (Dodo) Portion",
+    "Category": "Side",
+    "Price": 1000,
+    "IsAvailable": true
+  },
+  {
+    "Id": 5,
+    "Name": "Chapman",
+    "Category": "Drink",
+    "Price": 1500,
+    "IsAvailable": true
+  },
+  {
+    "Id": 6,
+    "Name": "Bottled Water",
+    "Category": "Drink",
+    "Price": 500,
+    "IsAvailable": true
+  }
+]

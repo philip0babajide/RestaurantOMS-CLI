@@ -1,0 +1,47 @@
+[
+  {
+    "OrderId": 1001,
+    "CustomerName": "Philip Babajide",
+    "TableNumber": 2,
+    "CreatedAt": "2026-11-30T14:18:18.5153746+01:00",
+    "Status": 3,
+    "Items": [
+      {
+        "MenuItemId": 3,
+        "ItemName": "Pounded Yam \u0026 Egusi Soup",
+        "Quantity": 3,
+        "UnitPrice": 5000,
+        "Subtotal": 15000
+      },
+      {
+        "MenuItemId": 5,
+        "ItemName": "Chapman",
+        "Quantity": 1,
+        "UnitPrice": 1500,
+        "Subtotal": 1500
+      }
+    ],
+    "Subtotal": 16500,
+    "Tax": 1237.50,
+    "TotalAmount": 17737.50
+  },
+  {
+    "OrderId": 1002,
+    "CustomerName": "Philip",
+    "TableNumber": 2,
+    "CreatedAt": "2026-11-30T14:27:44.1918768+01:00",
+    "Status": 3,
+    "Items": [
+      {
+        "MenuItemId": 6,
+        "ItemName": "Bottled Water",
+        "Quantity": 1,
+        "UnitPrice": 500,
+        "Subtotal": 500
+      }
+    ],
+    "Subtotal": 500,
+    "Tax": 37.50,
+    "TotalAmount": 537.50
+  }
+]
