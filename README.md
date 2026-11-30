@@ -10,7 +10,7 @@ The Restaurant Order Management System is a C# (.NET 8) command-line application
 
 * **Project Report (PDF):** [View Full Software Engineering Report](https://panatlanticuniversity-my.sharepoint.com/:w:/g/personal/mobolaji_babajide_pau_edu_ng/cQqGWON9AcPbSKucn4mmcTUBEgUDIFI0JDIOLPtthb2XoPL1EA)
 
-* **Diagrams:** [View system and design diagrams](RestaurantOMS-CLI\docs\diagrams)
+* **Diagrams:** [View system and design diagrams](docs/diagrams)
 
 ## Quick Start
 ```bash
